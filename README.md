@@ -118,7 +118,7 @@ partition BIOS Boot dédiée.
 
 <table>
   <tr>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <img src="portraits/stephan.png" width="150"
            alt="Portrait of Stephan"><br>
       <strong>Stephan GIULIANI</strong><br><br>
@@ -127,7 +127,7 @@ partition BIOS Boot dédiée.
       Web Application Developer<br>
       Symfony Developer
     </td>
-    <td align="center" width="50%">
+    <td align="center" valign="top" width="50%">
       <img src="portraits/camille.png" width="150"
            alt="AI-generated portrait of Camille"><br>
       <strong>Camille</strong><br><br>
